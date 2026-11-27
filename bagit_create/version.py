@@ -3,7 +3,7 @@ import subprocess
 
 # Change this when releasing a new version
 # The version setuptools will read
-__version__ = "1.5.3"
+__version__ = "1.5.4"
 
 
 def get_commit_hash():
